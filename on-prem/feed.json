@@ -2,6 +2,16 @@
   "schema": 1,
   "versions": [
     {
+      "version": "suite-v2026.12.2",
+      "digest": "sha256:6821236d7e3b627f23ae5e0baef72c9748973f1002bfbc2fc0d46bf747a7e5cb",
+      "promoted": "2026-12-03T23:57:32.000Z",
+      "forced": false,
+      "withdrawn": null,
+      "renderer": 3,
+      "notes": "https://releases.subd.app/#2026.12.2",
+      "subd": "subd-v2026.11.17"
+    },
+    {
       "version": "suite-v2026.12.0",
       "digest": "sha256:20ab96b3df908cd8a9131e00e0d745392bab061978f36bb8b715efa45b142e92",
       "promoted": "2026-12-01T23:10:48.000Z",
