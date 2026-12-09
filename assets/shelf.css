@@ -1578,6 +1578,53 @@ body.shelf {
 .note-body > * + * {
   margin-top: 10px;
 }
+/* The layout fences: a card, cards side by side, a download and
+ * facts, as a markdown page writes them (`::: card` and the rest). A
+ * card's heading is its title whichever level the page's outline gives
+ * it, and the paragraph under it says what the card is. */
+.prose .card > * + * {
+  margin-top: 16px;
+}
+.prose .card > :is(h2, h3) {
+  padding-top: 0;
+  border-top: 0;
+  font-size: 17px;
+  line-height: 1.4;
+}
+.prose .card > :is(h2, h3):first-child {
+  margin-top: 0;
+}
+.prose .card > :is(h2, h3) + p {
+  margin-top: 6px;
+  color: var(--meta);
+  font-size: 14px;
+}
+.prose .card + .card {
+  margin-top: 12px;
+}
+.prose .grid2 > .card {
+  margin-top: 0;
+}
+.prose .card > .facts {
+  margin-bottom: 0;
+}
+/* A card under the lede is what the page is for, and cards side by
+ * side are a passage of their own: each stands clear of what is above
+ * it. */
+.prose > h1:first-child + p + .card,
+.prose > .grid2 {
+  margin-top: 40px;
+}
+.download {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.download > p {
+  color: var(--meta);
+  font-size: 14px;
+}
 .hub .block:first-of-type {
   margin-top: 48px;
 }
